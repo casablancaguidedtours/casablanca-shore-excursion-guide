@@ -38,3 +38,18 @@ Every shore day is quoted in writing for your ship, date and group size — ther
 Tell us your all-aboard time first; the rest of the day is built backwards from it.
 
 
+
+
+## More Casablanca guides
+
+**Book this tour:** [Casablanca shore excursions — book with Casablanca Guided Tours](https://www.casablancaguidedtours.com/casablanca-shore-excursions)
+
+More guides from Casablanca Guided Tours:
+
+- [Casablanca layover tours at CMN](https://casablancaguidedtours.github.io/casablanca-layover-tour-guide/)
+- [Shore excursion planner for Casablanca](https://casablancaguidedtours.github.io/casablanca-shore-excursion-planner/)
+- [Airport transfers in Casablanca](https://casablancaguidedtours.github.io/casablanca-airport-transfer-guide/)
+- [Hassan II Mosque guided visits](https://casablancaguidedtours.github.io/casablanca-hassan-ii-mosque-guide/)
+- [Private driver day trips from Casablanca](https://casablancaguidedtours.github.io/casablanca-private-driver-guide/)
+- [Family tours in Casablanca](https://casablancaguidedtours.github.io/casablanca-family-tour-guide/)
+- [Honeymoon trips in Casablanca](https://casablancaguidedtours.github.io/casablanca-honeymoon-tour-guide/)
